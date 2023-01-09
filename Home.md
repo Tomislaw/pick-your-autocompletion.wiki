@@ -5,6 +5,6 @@
 ### Links
 
 * [Basic integration](https://github.com/Tomislaw/pick-your-autocompletion/wiki/Basic-integration)
+* [Customizing prompt](https://github.com/Tomislaw/pick-your-autocompletion/wiki/Customizing-prompt)
 * [Integration with custom backend](https://github.com/Tomislaw/pick-your-autocompletion/wiki/Integration-with-custom-backend)
 * [Integration with custom model running locally](https://github.com/Tomislaw/pick-your-autocompletion/wiki/Integration-with-custom-backend)
-* [Customizing prompt](https://github.com/Tomislaw/pick-your-autocompletion/wiki/Customizing-prompt)
